@@ -1,16 +1,14 @@
-Below is the hardware used to create this project.
+### _below is the hardware used to create this project_
 
-> Google Cloud Platform
-
+> **Google Cloud Platform**
 > * 4x Intel Haswell vCPU
 > * 15 GB Memory
 > * 500 GB SSD
 
-> OnePlus One
+> **OnePlus One**
 > * 3 GB Memory
 > * 64 GB eMMC
 
-> VirtualBox
-
+> **VirtualBox**
 > * 1 GB Memory
 > * 8 GB SSD
